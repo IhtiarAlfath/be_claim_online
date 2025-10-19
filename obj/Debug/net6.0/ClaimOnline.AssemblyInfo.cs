@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ClaimOnline")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b10c4281038495693eb2feea17b7ffd7b5d89956")]
 [assembly: System.Reflection.AssemblyProductAttribute("ClaimOnline")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ClaimOnline")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -113,3 +113,4 @@ E:\Ihtiar Alfath R.P\Programming\C\Claim Online API\ClaimOnline\obj\Debug\net6.0
 E:\Ihtiar Alfath R.P\Programming\C\Claim Online API\ClaimOnline\obj\Debug\net6.0\ClaimOnline.pdb
 E:\Ihtiar Alfath R.P\Programming\C\Claim Online API\ClaimOnline\obj\Debug\net6.0\ClaimOnline.genruntimeconfig.cache
 E:\Ihtiar Alfath R.P\Programming\C\Claim Online API\ClaimOnline\obj\Debug\net6.0\ref\ClaimOnline.dll
+E:\Ihtiar Alfath R.P\Programming\C\Claim Online API\ClaimOnline\obj\Debug\net6.0\ClaimOnline.sourcelink.json
