@@ -1,0 +1,65 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClaimOnline", "ClaimOnline.csproj", "{A22562D0-7AD8-42C7-A7F9-0825D8444D09}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1-Core", "1-Core", "{B6CDE055-3D88-45A7-B8A4-45F068C91282}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClaimOnline.Model", "..\ClaimOnline.Model\ClaimOnline.Model.csproj", "{DE2D7508-2554-41B1-B08D-99CC5AC821F3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2-Service", "2-Service", "{7BBFEFA6-6639-4346-A36A-AC98267DEFE0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3-Data", "3-Data", "{352A7DEA-2574-4491-BE70-056C227D1963}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClaimOnline.Service.Interface", "..\ClaimOnline.Service.Interface\ClaimOnline.Service.Interface.csproj", "{C212EF23-02BF-4DDB-B118-723ED9B90443}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClaimOnline.Service", "..\ClaimOnline.Service\ClaimOnline.Service.csproj", "{67140547-B417-417C-8AA0-E73893B1FBF2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClaimOnline.Data.Interface", "..\ClaimOnline.Data.Interface\ClaimOnline.Data.Interface.csproj", "{CEA97783-5270-4800-9D6E-CE2D1AF2270C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClaimOnline.Data", "..\ClaimOnline.Data\ClaimOnline.Data.csproj", "{A089E5B4-775E-4BB0-A428-74FD6168D5C7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A22562D0-7AD8-42C7-A7F9-0825D8444D09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A22562D0-7AD8-42C7-A7F9-0825D8444D09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A22562D0-7AD8-42C7-A7F9-0825D8444D09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A22562D0-7AD8-42C7-A7F9-0825D8444D09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE2D7508-2554-41B1-B08D-99CC5AC821F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE2D7508-2554-41B1-B08D-99CC5AC821F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE2D7508-2554-41B1-B08D-99CC5AC821F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE2D7508-2554-41B1-B08D-99CC5AC821F3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C212EF23-02BF-4DDB-B118-723ED9B90443}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C212EF23-02BF-4DDB-B118-723ED9B90443}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C212EF23-02BF-4DDB-B118-723ED9B90443}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C212EF23-02BF-4DDB-B118-723ED9B90443}.Release|Any CPU.Build.0 = Release|Any CPU
+		{67140547-B417-417C-8AA0-E73893B1FBF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67140547-B417-417C-8AA0-E73893B1FBF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67140547-B417-417C-8AA0-E73893B1FBF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67140547-B417-417C-8AA0-E73893B1FBF2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CEA97783-5270-4800-9D6E-CE2D1AF2270C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CEA97783-5270-4800-9D6E-CE2D1AF2270C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CEA97783-5270-4800-9D6E-CE2D1AF2270C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CEA97783-5270-4800-9D6E-CE2D1AF2270C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A089E5B4-775E-4BB0-A428-74FD6168D5C7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A089E5B4-775E-4BB0-A428-74FD6168D5C7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A089E5B4-775E-4BB0-A428-74FD6168D5C7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A089E5B4-775E-4BB0-A428-74FD6168D5C7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DE2D7508-2554-41B1-B08D-99CC5AC821F3} = {B6CDE055-3D88-45A7-B8A4-45F068C91282}
+		{C212EF23-02BF-4DDB-B118-723ED9B90443} = {7BBFEFA6-6639-4346-A36A-AC98267DEFE0}
+		{67140547-B417-417C-8AA0-E73893B1FBF2} = {7BBFEFA6-6639-4346-A36A-AC98267DEFE0}
+		{CEA97783-5270-4800-9D6E-CE2D1AF2270C} = {352A7DEA-2574-4491-BE70-056C227D1963}
+		{A089E5B4-775E-4BB0-A428-74FD6168D5C7} = {352A7DEA-2574-4491-BE70-056C227D1963}
+	EndGlobalSection
+EndGlobal
